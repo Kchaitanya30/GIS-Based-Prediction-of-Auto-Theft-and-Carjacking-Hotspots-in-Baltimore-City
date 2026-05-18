@@ -2,7 +2,7 @@
 
 An interactive GIS-based machine learning project that predicts auto theft and carjacking hotspot areas across Baltimore City using Random Forest classification.
 
-**[View Live Map](https://YOUR-USERNAME.github.io/baltimore-crime-hotspot-map/)**
+**[View Live Map](https://github.com/Kchaitanya30/GIS-Based-Prediction-of-Auto-Theft-and-Carjacking-Hotspots-in-Baltimore-City/blob/main/index.html)**
 
 ---
 
